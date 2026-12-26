@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Photography
+permalink: /photography/
+mood: dusk
+scripts: [viewer.js]
+description: Photographs by Laura Raiff. Self-portraits that tell a story, and pictures from outside.
+---
+{% from "macros.njk" import photo, blank, cover, viewer %}
+<div class="photos">
+  <h1>Photography</h1>
+  <p class="lead">{{ gallery.intro }}</p>
+  {% for s in gallery.series %}
+  {% set offset = loop.index0 * 2 %}
+  <section id="{{ s.folder }}">
+    <h2>{{ s.title }}</h2>
+    <p>{{ s.text }}</p>
+    <div class="row">
+      {% for sh in s.shoots %}{{ cover(sh, '/' | url) }}{% endfor %}
+      {% for p in s.photos %}{{ photo(p, '/' | url, true) }}{% endfor %}
+      {% for r in s.blanks %}{{ blank(r, hills, (loop.index0 + offset) % 5) }}{% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+{{ viewer() }}

@@ -1,0 +1,24 @@
+---
+layout: base.njk
+mood: dusk
+scripts: [viewer.js]
+pagination:
+  data: gallery.shoots
+  size: 1
+  alias: shoot
+permalink: "{{ shoot.url }}"
+eleventyComputed:
+  title: "{{ shoot.title }}"
+---
+{% from "macros.njk" import photo, viewer %}
+<div class="photos">
+  <p><a href="{{ '/photography/' | url }}#{{ shoot.series.folder }}">Back to {{ shoot.series.title }}</a></p>
+  <h1>{{ shoot.title }}</h1>
+  {% if shoot.subtitle %}<p class="subtitle">{{ shoot.subtitle }}</p>{% endif %}
+  <section>
+    <div class="row">
+      {% for p in shoot.photos %}{{ photo(p, '/' | url, true) }}{% endfor %}
+    </div>
+  </section>
+</div>
+{{ viewer() }}

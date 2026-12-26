@@ -1,0 +1,39 @@
+# Newest first. To add a paper, copy one block and change it.
+# "id" is any short unique name. "url" and "note" are optional.
+- id: motor-signals-2026
+  authors: Raiff L, Butler G, McFarlane K, Chandrasekaran B, Sitek KR
+  title: Motor signals modulate cortical but not subcortical processing of self-initiated sounds
+  venue: bioRxiv
+  year: 2026
+  note: Preprint, in review
+  url: https://doi.org/10.64898/2026.07.10.737812
+- id: diver-2026
+  authors: Vietorisz JS, … Raiff L, et al.
+  title: Wearable Sensor System for Diver Vital Signal Monitoring
+  venue: Military Medicine
+  year: 2026
+  url: https://academic.oup.com/milmed/article/191/Supplement_1/339/8751724
+- id: tus-2025
+  authors: Bortz E, San Antonio E, Sherman J, Tseng H, Raiff L, Han X
+  title: Transcranial ultrasound stimulation modulates neuronal membrane potentials across broad timescales in the awake mammalian brain
+  venue: Brain Stimulation
+  year: 2025
+  url: https://doi.org/10.1016/j.brs.2025.09.004
+- id: prosodic-2024
+  authors: Raiff L, Turashvili D, Heaton JT, De Luca G, Kline JC, Vojtech JM
+  title: Prosodic Preferences of Surface Electromyography-based Subvocal Speech for People with Laryngectomy
+  venue: Journal of Voice
+  year: 2024
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0892199724003734
+- id: prf-2024
+  authors: Sherman J, Bortz E, San Antonio E, Tseng H, Raiff L, Han X
+  title: Ultrasound pulse repetition frequency preferentially activates different neuron populations independent of cell type
+  venue: Journal of Neural Engineering
+  year: 2024
+  url: https://doi.org/10.1088/1741-2552/ad731c
+- id: semg-2022
+  authors: Vojtech JM, Mitchell CL, Raiff L, Kline JC, De Luca G
+  title: Prediction of Voice Fundamental Frequency and Intensity from Surface Electromyographic Signals of the Face and Neck
+  venue: Vibration
+  year: 2022
+  url: https://doi.org/10.3390/vibration5040041

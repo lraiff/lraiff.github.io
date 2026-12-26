@@ -1,0 +1,41 @@
+# The projects described on the Research page.
+# "papers" lists the ids of related entries in publications.yml.
+intro: How does the brain use sensory feedback to control speech, and what happens when that control fails? That question has run through every stage of my research, from vocal biomarkers to assistive communication technology to auditory neuroscience.
+projects:
+  - title: Hearing the sounds we make
+    where: SoundBrain Lab, Northwestern University
+    dates: 2026 to present
+    text: >-
+      Our motor and auditory systems are constantly interacting. In a high-density EEG
+      study with Dr. Kevin Sitek, I investigate how a simple motor action, like a button
+      press, modulates early and late auditory processing, captured by the
+      frequency-following response (FFR) and cortical event-related potentials (ERPs).
+      We found motor-related modulation only in the cortical ERPs, not in the FFR:
+      early, largely subcortical encoding faithfully represents the sound, while motor
+      context shapes processing later in cortex. The next question is whether the same
+      holds for speech, where auditory feedback actually guides movement.
+    papers: [motor-signals-2026]
+  - title: Voice biomarkers and assistive communication
+    where: Delsys, Inc. and the Sensorimotor Rehabilitation Engineering Lab, Boston University
+    dates: 2020 to 2025
+    text: >-
+      I began by studying relative fundamental frequency (RFF), an acoustic biomarker
+      for hyperfunctional voice disorders. Taking away a speaker's view of their listener
+      was enough to make their voice work harder, a striking reminder of how sensitive
+      speech control is to the sensory feedback we receive. At Delsys I automated RFF
+      with machine learning and signal processing, and worked on assistive
+      communication devices: a silent speech interface that turns muscle activity of the
+      articulators and neck into synthetic speech, where I added pitch and loudness, and
+      virtual keyboards personalized to the residual movement of people with ALS.
+    papers: [prosodic-2024, semg-2022]
+  - title: Ultrasound and single neurons
+    where: Han Lab, Boston University
+    dates: 2022 to 2023
+    text: >-
+      Ultrasound can change neural activity without surgery, but its biological
+      mechanisms are still being worked out. Using in vivo calcium and voltage imaging
+      in awake mice, I tested different ultrasound parameters and watched cellular-level
+      neuronal responses. Ultrasound can activate neurons on very short timescales and
+      may even entrain their activity, pointing to its therapeutic potential for people
+      with neurologic disorders.
+    papers: [tus-2025, prf-2024]

@@ -1,0 +1,28 @@
+---
+layout: base.njk
+title: Research
+permalink: /research/
+---
+{% from "macros.njk" import paper %}
+<div class="page">
+  <h1>Research</h1>
+  <p class="lead">{{ research.intro }}</p>
+  {% for r in research.projects %}
+  <article class="project">
+    <h2>{{ r.title }}</h2>
+    <div>
+      <p>{{ r.text }}</p>
+      <p class="quiet">{{ r.where }}, {{ r.dates }}</p>
+      <ul class="related">{% for p in publications | byIds(r.papers) %}<li><a href="#{{ p.id }}">{{ p.title }}</a> <span class="quiet">{{ p.year }}</span></li>{% endfor %}</ul>
+    </div>
+  </article>
+  {% endfor %}
+  <section class="listing">
+    <h2>Publications</h2>
+    <ul class="papers">{% for p in publications %}{{ paper(p) }}{% endfor %}</ul>
+  </section>
+  <section class="listing">
+    <h2>Presentations</h2>
+    <ul class="papers">{% for p in talks %}{{ paper(p) }}{% endfor %}</ul>
+  </section>
+</div>

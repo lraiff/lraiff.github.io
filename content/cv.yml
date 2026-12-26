@@ -1,0 +1,80 @@
+# Everything on the CV page except publications and presentations,
+# which come from publications.yml and talks.yml.
+education:
+  - title: PhD in Biomedical Engineering, neuroengineering track
+    place: Northwestern University, Chicago, IL
+    dates: Sep 2025 – present
+    points: ["Advisors: Dr. Bharath Chandrasekaran and Dr. Kevin Sitek"]
+  - title: Bachelor of Science in Biomedical Engineering, cum laude
+    place: Boston University, College of Engineering, Boston, MA
+    dates: May 2023
+    points: [Minor in Computer Engineering]
+awards:
+  - { title: "Association for Research in Otolaryngology (ARO) Don Henderson Travel Award ($1,500)", dates: 2027 }
+  - { title: "Mentoring Up & Down Certificate, Northwestern University", dates: 2026 }
+  - { title: "National Science Foundation (NSF) Graduate Research Fellowship ($159,000)", dates: 2026 – 2031 }
+  - { title: "Best Student Advisor Service Award, Boston University", dates: 2023 }
+  - { title: "Dean’s List, Boston University", dates: 2021 – 2023 }
+  - { title: "Undergraduate Research Opportunity Program (UROP) Award, Boston University ($8,325)", dates: 2021 – 2023 }
+  - { title: "Summer Term Alumni Research Scholar (STARS) Award, Boston University ($4,500)", dates: 2021 }
+research:
+  - title: Graduate Research Assistant
+    place: "SoundBrain Lab, Chicago, IL. PI: Bharath Chandrasekaran"
+    dates: Mar 2026 – present
+    points:
+      - EEG (ERP and FFR) data collection and analysis investigating neural processing of auditory-motor interactions
+      - Performed source localization analysis on subcortical auditory processing
+      - Developed software quantifying EEG acquisition pipeline delay
+      - Built circuit with force-sensitive resistor to record finger-press force measurements during button-press task
+  - title: Research Assistant
+    place: "Han Lab, Boston, MA. PI: Xue Han"
+    dates: Jan 2022 – May 2023
+    points:
+      - Performed in vivo voltage and calcium imaging with wide-field microscope on awake mice to investigate biological mechanisms of ultrasound neuromodulation
+      - Modeled mouse treadmill in CAD, assembled machined parts, and created circuitry with Teensy Arduino
+      - Investigated spatial correlation in modulated neuronal data and analyzed neuroimaging datasets
+  - title: Research Assistant
+    place: "Sensorimotor Rehabilitation Engineering Lab, Boston, MA. PI: Cara Stepp"
+    dates: Sep 2020 – Aug 2021
+    points:
+      - Analyzed speech data in Praat for effects of cognitive load and communication modalities (video or phone calls vs in-person) on diagnostic acoustic metrics (RFF)
+      - Presented poster at 2021 BU Undergraduate Research Opportunities Program Symposium to peers and researchers
+professional:
+  - title: Research & Development Engineer
+    place: Delsys, Inc., Natick, MA
+    dates: Jun 2023 – Jul 2025
+    points:
+      - Developed algorithms and software in Python for adaptive virtual keyboard communication device with IMU/EMG access control, designed for severe speech motor deficits
+      - Created assessment platform in C# for knee osteoarthritis, including remote video meetings, real-time markerless body tracking from a webcam, and joint metric calculations
+      - Engineered wearable underwater physiological optical sensor resistant to motion artifact with team of 8
+      - Designed experimental protocols for human subjects testing to validate device development
+      - Led development and design of data acquisition UI and software for wearable device in C#
+      - Oversaw transition of pre-commercial product to clinical trials with academic partners
+      - Collaborated with and managed 4 interns
+    image: delsys   # src/assets/img/delsys-960.webp and -1920.webp
+    image_alt: Laura at a computer wearing a Delsys wireless sensor on her forehead
+  - title: Research & Development Intern
+    place: Delsys, Inc., Natick, MA
+    dates: May 2022 – Aug 2022
+    points:
+      - Led algorithm development for automated acoustic speech signal compliancy analysis using Python and Tensorflow
+teaching:
+  - { title: "Probability, Statistics, and Data Science Teaching Fellow", place: Boston University College of Engineering, dates: Sep 2021 – May 2023 }
+  - { title: Linear Algebra Teaching Assistant, place: Boston University College of Engineering, dates: Sep 2022 – May 2023 }
+skills:
+  - { label: Programming, text: "Python, MATLAB, C++, C#, C, JavaScript" }
+  - { label: Signal processing, text: "EEG (ERP, FFR), EMG, physiological signal processing (PPG, ECG, EDA)" }
+  - { label: Hardware, text: "Arduino, circuit design, soldering, data acquisition (Trigno, Biosemi)" }
+  - { label: Imaging, text: wide-field calcium/voltage imaging }
+  - { label: Software, text: "Git, VS Code, Praat, PyCharm, Figma, Illustrator, Inkscape" }
+mentorship:
+  - { title: "GRADMaps Mentor, group of 4 first-year engineering PhD students, Northwestern", dates: 2026 – present }
+  - { title: "Joshua Shin, Undergraduate Researcher, Northwestern", dates: 2026 – present }
+  - { title: "Vidyuth Sridhar, Undergraduate Researcher, Northwestern", dates: 2026 – present }
+  - { title: "Zya Zheng, first-year biomedical engineering PhD student, Northwestern", dates: 2026 }
+  - { title: "Tyler Joe, R&D Engineer, Delsys", dates: 2024 – 2025 }
+  - { title: "Andrew Thynne, R&D Intern, Delsys", dates: 2024 }
+  - { title: "Anna Engel, R&D Intern, Delsys", dates: 2024 }
+  - { title: "Freshman Engineering Student Advisor, group of 20 students, Boston University", dates: 2021 – 2023 }
+referee: 
+    Journal of Neural Engineering, American Journal of Audiology

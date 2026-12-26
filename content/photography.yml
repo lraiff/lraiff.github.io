@@ -1,0 +1,77 @@
+# Each series shows every picture in its folder under "photos",
+# in file name order (01-..., 02-..., and so on).
+intro: Capturing the outside world, stepping into it, and creating my own worlds.
+series:
+  - title: Self-portraits
+    folder: self-portraits
+    text: Myself as subject and photographer.
+  - title: Outside
+    folder: outside
+    text: Nature, weather and whatever the light is doing.
+
+# Optional titles and descriptions. 
+captions: 
+  outside/mt-kearsarge/01-cover.jpeg:
+    title: Brink of Fall
+    alt: A view of the mountains in New Hampshire from the top of Mt. Kearsarge, with a few trees in the foreground and a cloudy sky above.
+  outside/mt-kearsarge/02-mtkearsarge.jpeg:
+    title: "awe"
+  outside/mt-kearsarge/03-mtkearsarge.jpeg:
+    title: "boo"
+  outside/mt-kearsarge/04-mtkearsarge.jpeg:
+    title: "coon piller"
+  outside/mt-kearsarge/05-mtkearsarge.jpeg:
+    title: "country roads"
+  outside/mt-kearsarge/06-mtkearsarge.jpeg:
+    title: "fern boi"
+  outside/mt-kearsarge/07-mtkearsarge.jpeg:
+    title: "my happy place"
+  outside/mt-kearsarge/08-mtkearsarge.jpeg:
+    title: "raccoon piller"
+  outside/mt-kearsarge/09-mtkearsarge.jpeg:
+    title: "rocks on top of the world"
+  outside/mt-kearsarge/10-mtkearsarge.jpeg:
+    title: "shiver"
+  outside/mt-kearsarge/11-mtkearsarge.jpeg:
+    title: "summit"
+
+# Each subfolder of a series is one photoshoot with its own page. Its cover is
+# the file named "cover" (cover.jpg, or 05-cover.jpg to keep its place
+# in the order), or else the first file. The title comes
+# from the folder name; to change it:
+shoots:
+  self-portraits/may-queen: May Queen
+
+# choose the pictures on the home page. If empty, the first
+# ones from each series are used. 
+home: 
+    - self-portraits/le-vent-souffle/01-cover.JPG
+    - self-portraits/may-queen/08-cover.JPG
+    - outside/mount-auburn-cemetery/01-mount-auburn.jpg
+    - outside/arboretum/01-cover.jpg
+    - outside/franconia-2024/01-cover.JPG
+
+# Optional line under the title on a shoot's page.
+subtitles:
+  outside/arboretum: ""
+  outside/mount-auburn-cemetery: "A walk through Mount Auburn Cemetery in Cambridge, MA, on a sunny day in late fall 2023. 
+                                  The end of my undergrad at Boston University was approaching, and with it a small grain of 
+                                  sadness in the greatest of times... Why can't it always be this way? My friend told me I looked 
+                                  like Hecate, relaxing by the water at her temple. Here I am trying to see it all in perspective. 
+                                  I look out and slowly zoom in on these grains of life, from a wide view of Boston from Washington 
+                                  Tower to close shots of milkweed with my macro lens."
+  outside/mt-kearsarge: "A hike up Mt. Kearsarge in Warner, NH on a brisk, cloudy Fall Equinox 2023. Andres came with me and shot the pictures of me.
+                        Wish I had brought another layer."
+  outside/franconia-2024: "Franconia Notch State Park in New Hampshire. One of my favorite place in New England.
+                           I took my camera out after a hiatus. I found the shots to be accidentally moody, perhaps a consequence of my attitude that day.
+                           NH in October swells with view vultures whose trash ends up on trails and traffic jams. I showed up with my camelback bladder pack, 
+                           merrel ankle boots, and a sense of superiority. But I am not different from the other combusion engine critter, no different from the 
+                           humbling mountain. For nature is all around, inside you and me. Look in, take a peep, and see."
+  self-portraits/le-vent-souffle: "Or.. the wind blows. Shot on Plum Island, MA June 2022. I am always inspired by the wind. The Wind Rises was always one of my favorite films, and 
+                                   on this windy summer afternoon on Plum Island, I captured the wind as it rose. I consider these to be my best shots, and this was the best summer."
+  self-portraits/bu-graduation: "Graduation at Boston University in May 2023. Landing on my feet as an engineer!"
+  self-portraits/may-queen: "Shot on the back porch of my apartment in Allston, Boston, MA 2024.
+                            I had recently gone to the Mitski concert for her 2023 album, The Land Is Inhospitable and So Are We, I had also recently watched the movie Midsommar.
+                            Valentine's Day 2024 was an evocative one and these two pieces of media I had recently consumed inspired this series. Here I embodied a character that blends
+                            the May Queen from Midsommar, the emotions in Mitski's First Love/Late Spring, and my own feelings of love, longing, frustration, and joy."
+  self-portraits/cursed: "October 2021, a last minute halloween costume turned photoshoot. Don't touch the art, it's cursed."

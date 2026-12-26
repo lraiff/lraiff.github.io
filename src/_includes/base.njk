@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} – {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<meta property="og:title" content="{% if title %}{{ title }} – {% endif %}{{ site.name }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:type" content="website">
+{% if siteUrl %}<link rel="canonical" href="{{ siteUrl }}{{ page.url }}">
+{% if gallery.home.length %}<meta property="og:image" content="{{ siteUrl }}{{ gallery.home[0].sizes[0].url }}">{% endif %}{% endif %}
+<link rel="icon" href="{{ '/assets/icon.svg' | url }}">
+<link rel="preload" href="{{ '/assets/fonts/ysabeau-latin-wght-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/style.css' | url }}">
+</head>
+<body class="{{ mood or 'fog' }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="{{ '/' | url }}">{{ site.name }}</a>
+  <nav aria-label="Main">
+    {% for n in [["/research/", "Research"], ["/cv/", "CV"], ["/photography/", "Photography"]] %}
+    <a href="{{ n[0] | url }}"{% if page.url == n[0] %} aria-current="page"{% endif %}>{{ n[1] }}</a>
+    {% endfor %}
+  </nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot">
+  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <p>{% for l in site.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+  <p>{{ site.location }}</p>
+  <p>Photographs and text © {{ year }} {{ site.name }}</p>
+</footer>
+{% for s in scripts %}<script type="module" src="{{ ('/assets/' + s) | url }}"></script>{% endfor %}
+</body>
+</html>

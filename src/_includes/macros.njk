@@ -1,0 +1,75 @@
+{% macro paper(p) %}
+<li{% if p.id %} id="{{ p.id }}"{% endif %}>
+  <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  <p>{{ p.authors | me | safe }}</p>
+  <p><i>{{ p.venue }}</i>, {{ p.year or p.date }}{% if p.note %}. {{ p.note }}{% endif %}</p>
+</li>
+{% endmacro %}
+
+{% macro rows(title, items) %}
+<section>
+  <h2>{{ title }}</h2>
+  {% for i in items %}
+  <div class="entry">
+    <p class="when">{{ i.dates }}</p>
+    <div>
+      {% if i.place %}<h3>{{ i.title }}</h3><p>{{ i.place }}</p>{% else %}<p>{{ i.title }}</p>{% endif %}
+      {% if i.points %}<ul>{% for p in i.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+      {{ entryPhoto(i, pics) }}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endmacro %}
+
+{% macro works(title, items) %}
+<section>
+  <h2>{{ title }}</h2>
+  {% for p in items %}
+  <div class="entry">
+    <p class="when">{{ p.year or p.date }}</p>
+    <div>
+      <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+      <p>{{ p.authors | me | safe }}</p>
+      <p><i>{{ p.venue }}</i>{% if p.note %}. {{ p.note }}{% endif %}</p>
+      {{ entryPhoto(p, pics) }}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endmacro %}
+
+{% macro photo(p, root, open) %}
+<a href="{% if open %}{{ p.sizes[p.sizes.length - 1].url | url }}{% else %}{{ '/photography/' | url }}{% endif %}" style="--r:{{ p.ratio }}"{% if open %} data-photo data-title="{{ p.title }}"{% endif %}>
+  <img src="{{ p.sizes[0].url | url }}" srcset="{{ p.sizes | srcset(root) }}" sizes="(max-width: 640px) 94vw, {{ (p.ratio * 34) | round }}vw" width="{{ p.sizes[0].w }}" height="{{ p.sizes[0].h }}" alt="{{ p.alt }}" loading="lazy">
+</a>
+{% endmacro %}
+
+{% macro blank(r, hills, n) %}
+<div class="blank" style="--r:{{ r }}">
+  <svg viewBox="{{ n * 210 }} 60 700 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">{% for d in hills.paths %}<path d="{{ d }}"/>{% endfor %}</svg>
+  <span>Photo to come</span>
+</div>
+{% endmacro %}
+
+{% macro entryPhoto(i, pics) %}{% set z = pics[i.image] if i.image else null %}{% if z %}{% set big = z | last %}<img class="entry-photo" src="{{ (z | first).url | url }}" srcset="{{ z | srcset('/' | url) }}" sizes="(max-width: 760px) 100vw, 28rem" width="{{ big.w }}" height="{{ big.h }}" loading="lazy" alt="{{ i.image_alt }}">{% endif %}{% endmacro %}
+
+{% macro cover(sh, root) %}
+{% set p = sh.cover %}
+<a class="cover" href="{{ sh.url | url }}" style="--r:{{ p.ratio }}">
+  <img src="{{ p.sizes[0].url | url }}" srcset="{{ p.sizes | srcset(root) }}" sizes="(max-width: 640px) 94vw, {{ (p.ratio * 34) | round }}vw" width="{{ p.sizes[0].w }}" height="{{ p.sizes[0].h }}" alt="" loading="lazy">
+  <span>{{ sh.title }}</span>
+</a>
+{% endmacro %}
+
+{% macro viewer() %}
+<dialog aria-label="Photo viewer">
+  <img alt="">
+  <p></p>
+  <div>
+    <button type="button" data-prev>Previous</button>
+    <button type="button" data-next>Next</button>
+    <button type="button" data-close>Close</button>
+  </div>
+</dialog>
+{% endmacro %}

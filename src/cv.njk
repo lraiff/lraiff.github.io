@@ -1,0 +1,23 @@
+---
+layout: base.njk
+title: CV
+permalink: /cv/
+---
+{% from "macros.njk" import rows, works with context %}
+<div class="page cv">
+  <h1>Curriculum vitae</h1>
+  <p class="download"><a href="{{ ('/files/' + site.cv_file) | url }}">Download the PDF</a></p>
+  {{ rows("Education", cv.education) }}
+  {{ rows("Fellowships and awards", cv.awards) }}
+  {{ works("Publications", publications) }}
+  {{ works("Conference presentations", talks) }}
+  {{ rows("Research experience", cv.research) }}
+  {{ rows("Professional experience", cv.professional) }}
+  {{ rows("Teaching", cv.teaching) }}
+  <section>
+    <h2>Technical skills</h2>
+    {% for s in cv.skills %}<div class="entry"><p class="when">{{ s.label }}</p><div><p>{{ s.text }}</p></div></div>{% endfor %}
+  </section>
+  {{ rows("Mentorship", cv.mentorship) }}
+  <section><h2>Ad hoc referee</h2><div class="entry"><p class="when"></p><div><p>{{ cv.referee }}</p></div></div></section>
+</div>

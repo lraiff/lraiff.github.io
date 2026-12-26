@@ -1,0 +1,19 @@
+# Conference presentations, newest first.
+- authors: Raiff L, Chandrasekaran B, Sitek KR
+  title: EEG Source Modeling Reveals Subcortical Auditory-Motor Interactions Not Detectable in the Sensor Space
+  venue: Organization for Human Brain Mapping, Toronto, Canada
+  date: June 2027
+- authors: Raiff L, Chandrasekaran B, Sitek KR
+  title: Dissociating Motor-Induced Suppression from Expectation Across the Auditory Hierarchy
+  venue: Association for Research in Otolaryngology Midwinter Meeting, San Francisco, CA
+  date: February 2027
+- authors: Raiff L, Kirchgessner E, Gill A, Madoule M, Marks K, Stepp CE, Kline JC, Vojtech JM
+  title: Development of an Automated Relative Fundamental Frequency Analysis for Clinical Evaluation
+  venue: Boston Speech Motor Control Symposium, Boston, MA
+  date: June 2023
+  image: rff-poster   # src/assets/img/rff-poster-960.webp and -1200.webp
+  image_alt: Laura and Eric Kirchgessner standing beside their poster on automating relative fundamental frequency estimation
+- authors: Gill A, Raiff L, Kirchgessner E, Stepp CE, Kline JC, Vojtech JM
+  title: Validation of an automated relative fundamental frequency analysis for clinical voice evaluation
+  venue: Advances in Quantitative Laryngology, Voice and Speech Research, Phoenix, AZ
+  date: March 2023
