@@ -1,14 +1,15 @@
 # Your name, links and the words on the home page.
 name: Laura Raiff
 description: Laura Raiff is a biomedical engineering PhD student at Northwestern University studying how the brain uses sensory feedback to control speech. She is also a photographer.
-tagline: I study how the brain hears the sounds we make ourselves.
+tagline: I study the sensory consequences of how we interact with and express ourselves in the world.
 intro: >-
   I'm a PhD student in biomedical engineering at Northwestern University, on the
-  neuroengineering track, advised by Dr. Bharath Chandrasekaran and Dr. Kevin Sitek.
+  neuroengineering track.
   I study how the brain uses sensory feedback to control speech, and what happens
-  when that control fails. Right now I use high-density EEG to see how our own
+  when that control fails. Right now I use EEG to see how our own
   movements shape the way we hear, from early subcortical encoding to later
-  processing in cortex.
+  processing in cortex. I'm especially interested in the neural circuits where speech,
+  movement and hearing meet, and how they break down in neurodegenerative disease.
 funding: My work is supported by a National Science Foundation Graduate Research Fellowship.
 email: lauraraiff14@gmail.com
 location: Chicago, IL

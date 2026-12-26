@@ -63,7 +63,7 @@ teaching:
   - { title: Linear Algebra Teaching Assistant, place: Boston University College of Engineering, dates: Sep 2022 – May 2023 }
 skills:
   - { label: Programming, text: "Python, MATLAB, C++, C#, C, JavaScript" }
-  - { label: Signal processing, text: "EEG (ERP, FFR), EMG, physiological signal processing (PPG, ECG, EDA)" }
+  - { label: Signal processing, text: "EEG, EMG, physiological signal processing (PPG, ECG, EDA)" }
   - { label: Hardware, text: "Arduino, circuit design, soldering, data acquisition (Trigno, Biosemi)" }
   - { label: Imaging, text: wide-field calcium/voltage imaging }
   - { label: Software, text: "Git, VS Code, Praat, PyCharm, Figma, Illustrator, Inkscape" }
@@ -71,7 +71,6 @@ mentorship:
   - { title: "GRADMaps Mentor, group of 4 first-year engineering PhD students, Northwestern", dates: 2026 – present }
   - { title: "Joshua Shin, Undergraduate Researcher, Northwestern", dates: 2026 – present }
   - { title: "Vidyuth Sridhar, Undergraduate Researcher, Northwestern", dates: 2026 – present }
-  - { title: "Zya Zheng, first-year biomedical engineering PhD student, Northwestern", dates: 2026 }
   - { title: "Tyler Joe, R&D Engineer, Delsys", dates: 2024 – 2025 }
   - { title: "Andrew Thynne, R&D Intern, Delsys", dates: 2024 }
   - { title: "Anna Engel, R&D Intern, Delsys", dates: 2024 }

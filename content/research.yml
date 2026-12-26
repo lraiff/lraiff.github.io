@@ -1,41 +1,56 @@
 # The projects described on the Research page.
 # "papers" lists the ids of related entries in publications.yml.
-intro: How does the brain use sensory feedback to control speech, and what happens when that control fails? That question has run through every stage of my research, from vocal biomarkers to assistive communication technology to auditory neuroscience.
+intro: >-
+  How does the brain use sensory feedback to control speech, and what happens when that control fails? 
+  That question has run through nearly every stage of my research, from vocal biomarkers to assistive 
+  communication technology to auditory neuroscience. A controller model can capture how a speaker adjusts 
+  their voice with just a handful of parameters. I want to understand the neural processing underneath it: 
+  which circuits are listening, which are moving, and how they decide what feedback to use.
 projects:
-  - title: Hearing the sounds we make
+  - title: Auditory-motor interactions
     where: SoundBrain Lab, Northwestern University
     dates: 2026 to present
     text: >-
-      Our motor and auditory systems are constantly interacting. In a high-density EEG
-      study with Dr. Kevin Sitek, I investigate how a simple motor action, like a button
-      press, modulates early and late auditory processing, captured by the
+      Movement has auditory consequences, and so our motor and sensory systems are constantly interacting. In an EEG
+      study, I investigate how a simple motor action, like a button
+      press, modulates early and late auditory processing, captured by the scalp-recorded
       frequency-following response (FFR) and cortical event-related potentials (ERPs).
-      We found motor-related modulation only in the cortical ERPs, not in the FFR:
+      In our initial single-channel investigation, we found motor-related modulation only in the cortical ERPs, not in the FFR:
       early, largely subcortical encoding faithfully represents the sound, while motor
-      context shapes processing later in cortex. The next question is whether the same
+      context shapes processing later in cortex. However, when we added more channels and did distributed source modeling, we were able
+      to disentagle sources of the FFR and observe an isolated subcorical auditory-motor interaction. The next question is whether the same
       holds for speech, where auditory feedback actually guides movement.
     papers: [motor-signals-2026]
-  - title: Voice biomarkers and assistive communication
-    where: Delsys, Inc. and the Sensorimotor Rehabilitation Engineering Lab, Boston University
-    dates: 2020 to 2025
+  - title: Acoustic voice measures
+    where: Sensorimotor Rehabilitation Engineering Lab, Boston University, and Delsys, Inc.
+    dates: 2020 to 2023
     text: >-
-      I began by studying relative fundamental frequency (RFF), an acoustic biomarker
-      for hyperfunctional voice disorders. Taking away a speaker's view of their listener
-      was enough to make their voice work harder, a striking reminder of how sensitive
-      speech control is to the sensory feedback we receive. At Delsys I automated RFF
-      with machine learning and signal processing, and worked on assistive
-      communication devices: a silent speech interface that turns muscle activity of the
-      articulators and neck into synthetic speech, where I added pitch and loudness, and
-      virtual keyboards personalized to the residual movement of people with ALS.
+      I studied relative fundamental frequency (RFF), an acoustic measure of vocal
+      effort. In my own project, only audio-only communication lowered RFF compared to in-person and 
+      audiovisual communication, suggesting
+      that speakers work harder when they can't see their listener, while video
+      telehealth remains a viable option for voice therapy. At Delsys, I later
+      automated the RFF calculation with signal processing and machine learning, 
+      which otherwise takes tedious manual estimation.
+    papers: []
+  - title: Assistive communication
+    where: Delsys, Inc.
+    dates: 2022 to 2025
+    text: >-
+      I built virtual keyboards controlled by muscle and motion sensors and with
+      personalized layouts to each user's range of movement, for people such as those with
+      ALS. I also worked on a silent speech interface that turns muscle activity into
+      synthetic speech, where my role was adding pitch and loudness.
     papers: [prosodic-2024, semg-2022]
-  - title: Ultrasound and single neurons
+  - title: Ultrasound stimulation and optical imaging
     where: Han Lab, Boston University
     dates: 2022 to 2023
     text: >-
-      Ultrasound can change neural activity without surgery, but its biological
+      Ultrasound can change neural activity, but its biological
       mechanisms are still being worked out. Using in vivo calcium and voltage imaging
-      in awake mice, I tested different ultrasound parameters and watched cellular-level
+      in awake mice, I tested different ultrasound parameters and imaged cellular-level
       neuronal responses. Ultrasound can activate neurons on very short timescales and
       may even entrain their activity, pointing to its therapeutic potential for people
-      with neurologic disorders.
+      with neurologic disorders. Watching it change neural activity showed me that the
+      circuits behind behavior are physical tissue we can measure and even modulate.
     papers: [tus-2025, prf-2024]
