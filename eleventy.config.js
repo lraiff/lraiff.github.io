@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import * as yaml from "js-yaml";
 import sharp from "sharp";
 import { ridge, W, H, LAYERS } from "./src/assets/ridges.js";
@@ -23,13 +24,15 @@ async function gallery() {
       if (e.isDirectory()) continue;
       const n = e.name, key = `${folder}/${n}`, src = path.join("photos", key);
       if (!OK.test(n)) { console.warn(`Skipped ${src}: save it as a JPG first.`); continue; }
-      const c = captions[key] || {}, slug = clean(key);
+      // The fingerprint of the picture's contents is part of the copy's name, so a renamed
+      // or replaced picture can never pick up another picture's old copy.
+      const c = captions[key] || {}, slug = `${clean(key)}-${createHash("sha1").update(fs.readFileSync(src)).digest("hex").slice(0, 8)}`;
       fs.mkdirSync(OUT, { recursive: true });
-      const mtime = fs.statSync(src).mtimeMs, sizes = [];
+      const sizes = [];
       let ratio = 1;
       for (const w of [700, 1400, 2200]) {
         const file = `${OUT}/${slug}-${w}.webp`;
-        if (!fs.existsSync(file) || fs.statSync(file).mtimeMs < mtime)
+        if (!fs.existsSync(file))
           await sharp(src).rotate().resize({ width: w, height: w, fit: "inside", withoutEnlargement: true }).webp({ quality: 84 }).toFile(file);
         const m = await sharp(file).metadata();
         ratio = m.width / m.height;

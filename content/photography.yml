@@ -8,6 +8,9 @@ series:
   - title: Outside
     folder: outside
     text: Nature, weather and whatever the light is doing.
+  - title: Grad photos
+    folder: grad-photos
+    text: Graduation portraits, including commissioned shoots.
 
 # Optional titles and descriptions. 
 captions: 
@@ -34,12 +37,23 @@ captions:
     title: "shiver"
   outside/mt-kearsarge/11-mtkearsarge.jpeg:
     title: "summit"
+  outside/westerly/01-cover.jpeg:
+    title: "shine through"
+  outside/westerly/02-westerly.jpeg:
+    title: "serenity"
+  outside/westerly/03-westerly.jpeg:
+    title: "jog on the beach"
+  outside/westerly/04-westerly.jpeg:
+    title: "beach read"
+  outside/westerly/05-westerly.jpeg:
+    title: "at home at the shore"
 
 # Each subfolder of a series is one photoshoot with its own page. Its cover is
 # the file named "cover" (cover.jpg, or 05-cover.jpg to keep its place
 # in the order), or else the first file. The title comes
 # from the folder name; to change it:
 shoots:
+  grad-photos/me: BU graduation
   self-portraits/may-queen: May Queen
 
 # choose the pictures on the home page. If empty, the first
@@ -67,11 +81,20 @@ subtitles:
                            NH in October swells with view vultures whose trash ends up on trails and traffic jams. I showed up with my camelback bladder pack, 
                            merrel ankle boots, and a sense of superiority. But I am not different from the other combusion engine critter, no different from the 
                            humbling mountain. For nature is all around, inside you and me. Look in, take a peep, and see."
+  outside/westerly: "One last beach get-a-way with my some of my favorite girlfriends in Boston before I moved to Chicago. Westerly, CT. I was at the beach a lot
+                    during my time in New England."
+                    
   self-portraits/le-vent-souffle: "Or.. the wind blows. Shot on Plum Island, MA June 2022. I am always inspired by the wind. The Wind Rises was always one of my favorite films, and 
                                    on this windy summer afternoon on Plum Island, I captured the wind as it rose. I consider these to be my best shots, and this was the best summer."
-  self-portraits/bu-graduation: "Graduation at Boston University in May 2023. Landing on my feet as an engineer!"
+  grad-photos/me: "Graduation at Boston University in May 2023. Landing on my feet as an engineer!"
   self-portraits/may-queen: "Shot on the back porch of my apartment in Allston, Boston, MA 2024.
                             I had recently gone to the Mitski concert for her 2023 album, The Land Is Inhospitable and So Are We, I had also recently watched the movie Midsommar.
                             Valentine's Day 2024 was an evocative one and these two pieces of media I had recently consumed inspired this series. Here I embodied a character that blends
                             the May Queen from Midsommar, the emotions in Mitski's First Love/Late Spring, and my own feelings of love, longing, frustration, and joy."
   self-portraits/cursed: "October 2021, a last minute halloween costume turned photoshoot. Don't touch the art, it's cursed."
+  self-portraits/online: "In my first apartment during the pandemic, I felt as if I was being absorbed into my screens. Performing for the online world yet somehow I felt so exposed 
+                          doing all my research in my room. On zoom calls, everyone got to see my living quarters. I also felt I had to perform for social media, follow the right social rules
+                          and have the right beliefs. It was a scary time."
+  self-portraits/in-your-smile: "Another trip to the Arboretum in Jamaica Plain, MA. Capturing the early spring time here, and was inspired by Angel Olsen's song: Spring.
+                                Eternally in your smile... I was deep in love."
+
