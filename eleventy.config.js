@@ -55,8 +55,11 @@ async function gallery() {
       const inside = await load(folder, `the shoot ${title}`);
       if (!inside.length) continue;
       const cover = inside.find((p) => /(^|-)cover\./i.test(p.name)) || inside[0];
-      own.push({ subtitle: (conf.subtitles || {})[folder] || "", title, cover, photos: inside, series: s, url: `/photography/${clean(s.folder)}/${clean(e.name)}/` });
+      own.push({ folder, subtitle: (conf.subtitles || {})[folder] || "", title, cover, photos: inside, series: s, url: `/photography/${clean(s.folder)}/${clean(e.name)}/` });
     }
+    // Follow the "order" list; anything not on it goes at the end.
+    const order = conf.order || [], rank = (f) => (order.includes(f) ? order.indexOf(f) : order.length);
+    own.sort((a, b) => rank(a.folder) - rank(b.folder));
     shoots.push(...own);
     series.push({ ...s, photos, shoots: own, blanks: photos.length || own.length ? [] : (SHAPES[s.folder] || [1.5, 0.8, 1.5]) });
   }

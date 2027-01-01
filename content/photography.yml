@@ -12,6 +12,27 @@ series:
     folder: grad-photos
     text: Graduation portraits, including commissioned shoots.
 
+# The order of the collections within each section. Move the lines up or down.
+# A collection that isn't listed goes at the end of its section.
+order:
+  - self-portraits/le-vent-souffle
+  - self-portraits/may-queen
+  - self-portraits/womanly
+  - self-portraits/online
+  - self-portraits/ennui
+  - self-portraits/cursed
+  - self-portraits/in-a-place-so-beautiful
+  - self-portraits/in-your-smile
+  - outside/esplanade
+  - outside/franconia-2024
+  - outside/westerly
+  - outside/mount-auburn-cemetery
+  - outside/allston
+  - outside/arboretum
+  - outside/mt-kearsarge
+  - outside/presque-isle
+  - grad-photos/me
+
 # Optional titles and descriptions. 
 captions: 
   outside/mt-kearsarge/01-cover.jpeg:
@@ -22,7 +43,7 @@ captions:
   outside/mt-kearsarge/03-mtkearsarge.jpeg:
     title: "boo"
   outside/mt-kearsarge/04-mtkearsarge.jpeg:
-    title: "coon piller"
+    title: "raccoon piller"
   outside/mt-kearsarge/05-mtkearsarge.jpeg:
     title: "country roads"
   outside/mt-kearsarge/06-mtkearsarge.jpeg:
@@ -37,6 +58,7 @@ captions:
     title: "shiver"
   outside/mt-kearsarge/11-mtkearsarge.jpeg:
     title: "summit"
+
   outside/westerly/01-cover.jpeg:
     title: "shine through"
   outside/westerly/02-westerly.jpeg:
@@ -48,26 +70,136 @@ captions:
   outside/westerly/05-westerly.jpeg:
     title: "at home at the shore"
 
+  outside/franconia-2024/01-franconia2024.JPG:
+    title: "the hut"
+  outside/franconia-2024/02-franconia2024.JPG:
+    title: "am i even here"
+  outside/franconia-2024/03-cover.JPG:
+    title: "I93"
+  outside/franconia-2024/04-franconia2024.JPG:
+    title: "through the window"
+  outside/franconia-2024/05-franconia2024.JPG:
+    title: "'scape"
+
+  outside/arboretum/01-arboretum.jpg:
+    title: "landscape"
+  outside/arboretum/02-arboretum.jpg:
+    title: "daffodil rock"
+  outside/arboretum/03-arboretum.jpg:
+    title: "branch"
+  outside/arboretum/04-arboretum.jpg:
+    title: "hanging blooms"
+  outside/arboretum/05-arboretum.jpg:
+    title: "cork tall"
+  outside/arboretum/07-arboretum.jpg:
+    title: "dark dres"
+  outside/arboretum/08-arboretum.jpg:
+    title: "rhododendron"
+  outside/arboretum/10-cover.jpg:
+    title: "magnolia 1"
+  outside/arboretum/11-arboretum.jpg:
+    title: "sakura world"
+  outside/arboretum/12-arboretum.jpg:
+    title: "close cherry"
+  
+  outside/allston/01-cover.jpg:
+    title: "blanchard's"
+  outside/allston/02-allston.jpg:
+    title: "mass pike bridge"
+  outside/allston/03-allston.jpg:
+    title: "flag"
+  outside/allston/04-allston.jpg:
+    title: "rock - Ringer Park"
+  outside/allston/05-allston.jpg:
+    title: "twin donuts"
+  
+  outside/presque-isle/01-cover.jpg:
+    title: "in circles"
+  outside/presque-isle/02-presqueisle.jpg:
+    title: "a piggy back ride"
+  outside/presque-isle/03-presqueisle.jpg:
+    title: "boho chic"
+  outside/presque-isle/04-presqueisle.jpg:
+    title: "laura's hair blowing in the wind"
+  outside/presque-isle/05-presqueisle.jpg:
+    title: "rocks and seagull"
+  
+  outside/esplanade/01-esplanade.jpg:
+    title: "city reflections"
+  outside/esplanade/02-esplanade.jpg:
+    title: "b&w benches"
+  outside/esplanade/03-esplanade.jpg:
+    title: "fallen willow"
+  outside/esplanade/04-esplanade.jpg:
+    title: "fall bridge"
+  outside/esplanade/05-esplanade.jpg:
+    title: "who was here first"
+  outside/esplanade/06-esplanade.jpg:
+    title: "scar"
+  outside/esplanade/07-esplanade.jpg:
+    title: "puff plants - two swans"
+  outside/esplanade/08-esplanade.jpg:
+    title: "to be alone with you"
+  outside/esplanade/09-esplanade.jpg:
+    title: "lost in the willow"
+  outside/esplanade/10-cover.jpg:
+    title: "willow inferno"
+  
+  self-portraits/ennui/01-cover.jpg:
+    title: "ennui"
+  self-portraits/ennui/02-ennui.jpg:
+    title: "glare"
+  self-portraits/ennui/03-ennui.jpg:
+    title: "softly"
+  self-portraits/ennui/04-ennui.jpg:
+    title: "sneaky smile"
+  self-portraits/ennui/05-ennui.jpg:
+    title: "teeth"
+  
+  self-portraits/womanly/01-womanly.jpg:
+    title: "lemons"
+  self-portraits/womanly/02-womanly.jpg:
+    title: "dropping lemons"
+  self-portraits/womanly/03-cover.jpg:
+    title: "lemon face"
+  self-portraits/womanly/04-womanly.jpg:
+    title: "the laundry - back"
+  self-portraits/womanly/05-womanly.jpg:
+    title: "the laundry - side"
+  self-portraits/womanly/06-womanly.jpg:
+    title: "on the line"
+
+  self-portraits/in-a-place-so-beautiful/in a place so beautiful.jpg:
+    title: "in a place so beautiful"
+  self-portraits/in-a-place-so-beautiful/it can be hard to realize i belong.jpg:
+    title: "it can be hard to realize I belong"
+  self-portraits/in-a-place-so-beautiful/pumpkin porch.jpg:
+    title: "pumpkin porch"
+  self-portraits/in-a-place-so-beautiful/sly.jpg:
+    title: "sly"
+
 # Each subfolder of a series is one photoshoot with its own page. Its cover is
 # the file named "cover" (cover.jpg, or 05-cover.jpg to keep its place
 # in the order), or else the first file. The title comes
 # from the folder name; to change it:
 shoots:
-  grad-photos/me: BU graduation
+  outside/mount-auburn-cemetery: Mount Auburn Cemetery
+  outside/mt-kearsarge: Mt. Kearsarge
+  outside/presque-isle: Presque Isle
   self-portraits/may-queen: May Queen
 
 # choose the pictures on the home page. If empty, the first
 # ones from each series are used. 
-home: 
+home:
     - self-portraits/le-vent-souffle/01-cover.JPG
+    - outside/allston/02-allston.jpg
+    - outside/esplanade/10-cover.jpg
+    - outside/westerly/01-cover.jpeg
     - self-portraits/may-queen/08-cover.JPG
-    - outside/mount-auburn-cemetery/01-mount-auburn.jpg
-    - outside/arboretum/01-cover.jpg
-    - outside/franconia-2024/01-cover.JPG
 
 # Optional line under the title on a shoot's page.
 subtitles:
-  outside/arboretum: ""
+  outside/arboretum: "Blossom bursting during an observant and optimistic walk through the Arboretum in Jamaica Plain, MA."
   outside/mount-auburn-cemetery: "A walk through Mount Auburn Cemetery in Cambridge, MA, on a sunny day in late fall 2023. 
                                   The end of my undergrad at Boston University was approaching, and with it a small grain of 
                                   sadness in the greatest of times... Why can't it always be this way? My friend told me I looked 
@@ -76,15 +208,16 @@ subtitles:
                                   Tower to close shots of milkweed with my macro lens."
   outside/mt-kearsarge: "A hike up Mt. Kearsarge in Warner, NH on a brisk, cloudy Fall Equinox 2023. Andres came with me and shot the pictures of me.
                         Wish I had brought another layer."
-  outside/franconia-2024: "Franconia Notch State Park in New Hampshire. One of my favorite place in New England.
+  outside/franconia-2024: "Franconia Notch State Park in New Hampshire. One of my favorite places in New England.
                            I took my camera out after a hiatus. I found the shots to be accidentally moody, perhaps a consequence of my attitude that day.
-                           NH in October swells with view vultures whose trash ends up on trails and traffic jams. I showed up with my camelback bladder pack, 
-                           merrel ankle boots, and a sense of superiority. But I am not different from the other combusion engine critter, no different from the 
+                           NH in October swells with view vultures whose trash ends up on trails and traffic jams. I showed up with my CamelBak bladder pack, 
+                           Merrell ankle boots, and a sense of superiority. But I am not different from the other combustion engine critters, no different from the 
                            humbling mountain. For nature is all around, inside you and me. Look in, take a peep, and see."
-  outside/westerly: "One last beach get-a-way with my some of my favorite girlfriends in Boston before I moved to Chicago. Westerly, CT. I was at the beach a lot
+  outside/westerly: "One last beach getaway with some of my favorite girlfriends in Boston before I moved to Chicago. Westerly, RI. I was at the beach a lot
                     during my time in New England."
+  outside/presque-isle: "A trip up to Lake Erie after my senior Prom with some of my dearest friends. Featured is my oldest friend, whose name is also Laura."
                     
-  self-portraits/le-vent-souffle: "Or.. the wind blows. Shot on Plum Island, MA June 2022. I am always inspired by the wind. The Wind Rises was always one of my favorite films, and 
+  self-portraits/le-vent-souffle: "Or... the wind blows. Shot on Plum Island, MA June 2022. I am always inspired by the wind. The Wind Rises was always one of my favorite films, and 
                                    on this windy summer afternoon on Plum Island, I captured the wind as it rose. I consider these to be my best shots, and this was the best summer."
   grad-photos/me: "Graduation at Boston University in May 2023. Landing on my feet as an engineer!"
   self-portraits/may-queen: "Shot on the back porch of my apartment in Allston, Boston, MA 2024.
@@ -97,4 +230,8 @@ subtitles:
                           and have the right beliefs. It was a scary time."
   self-portraits/in-your-smile: "Another trip to the Arboretum in Jamaica Plain, MA. Capturing the early spring time here, and was inspired by Angel Olsen's song: Spring.
                                 Eternally in your smile... I was deep in love."
+  self-portraits/ennui: "Bored during Zoom University, 2021. How I appear on and off camera."
 
+  self-portraits/womanly: "2020 and bitter about being a woman"
+
+  self-portraits/in-a-place-so-beautiful: "it can be hard to realize I belong. my camera was purposely out of focus as I was so enamored by the beauty of the city of Boston"
